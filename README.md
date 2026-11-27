@@ -4,17 +4,7 @@
 
 ## Overview
 
-This repository serves as a **template** for simulation projects developed in the MA course  
-**“Agent-based Modelling for Archaeologists: From Concept to Application and Publication.”**
-
-It provides a recommended folder structure and documentation style to ensure that every project is:
-- Reproducible  
-- Transparent  
-- Citable  
-- Easy to understand and extend
-
-Replace this text with a short description of your own project once you fork the repository.
-
+This repository contains my coursework for *Agent-based Modelling for Archaeologists: From Concept to Application and Publication*. I am learning to build simulations in NetLogo and will use this space to document my exercises and develop my course project.
 ---
 
 ## Repository structure
