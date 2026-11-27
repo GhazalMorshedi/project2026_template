@@ -5,6 +5,7 @@
 ## Overview
 
 This repository contains my coursework for *Agent-based Modelling for Archaeologists: From Concept to Application and Publication*. I am learning to build simulations in NetLogo and will use this space to document my exercises and develop my course project.
+
 ---
 
 ## Repository structure
